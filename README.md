@@ -2,7 +2,7 @@
 
 # Mohammad Naghibi
 
-**Senior Software Engineer · Platform & Data Infrastructure**
+**Platform Engineer · Infrastructure, Reliability & Data**
 
 Neyshabur, Iran · Open to remote and relocation
 
@@ -18,7 +18,7 @@ Neyshabur, Iran · Open to remote and relocation
 
 Software engineer with **9+ years** across backend development, data engineering, and production infrastructure.
 
-Currently responsible for the production infrastructure of a multi-tenant, real-time learning platform, covering on-premise delivery, licensing, observability, and security. Previously built data platforms from scratch, including pipelines, Kimball data warehouses, CDC, and BI.
+Currently responsible for the production infrastructure of a multi-tenant, real-time learning platform, covering on-premise delivery, licensing, observability, security, and cloud cost. Previously built data platforms from scratch, including pipelines, Kimball data warehouses, CDC, and BI.
 
 ### Tech Stack
 
@@ -38,7 +38,7 @@ Currently responsible for the production infrastructure of a multi-tenant, real-
 
 ### Recent Highlights
 
-- **Fractal** (Senior Software Engineer, Sept 2026 – present): shipped the on-premise edition of a real-time learning platform, including licensing with signed time-limited leases; cut SMS alert noise by 87%; moved internal tools behind a WireGuard VPN.
+- **Fractal** (Senior Software Engineer, Sept 2026 – present): built license activation with signed time-limited leases for the on-premise edition of a real-time learning platform; cut SMS alert noise by 87%; moved internal tools behind a WireGuard VPN; modeled cloud cost options with up to 70% savings.
 - **Skyroom** (Data Engineer, May 2026 – Sept 2026): built a PostgreSQL replication watchdog; delivered traffic reporting from raw Nginx logs using DuckDB.
 - **Fractal** (Data Engineer, 2024 – 2026): designed Kimball-based warehouses and ETL workflows, launched an Apache Superset BI platform, and built a RAG-based chatbot prototype.
 
